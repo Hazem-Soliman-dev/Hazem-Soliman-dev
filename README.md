@@ -190,6 +190,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 - Profile management with proposal history
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ProposliGo)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://proposligo.vercel.app)
 
 ---
 
@@ -210,6 +211,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 - Financial reports (Income Statement, Balance Sheet)
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/mosanada)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mosanada-production.up.railway.app/api/docs)
 
 ---
 
@@ -219,6 +221,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 **Stack:** Next.js · TypeScript · Tailwind CSS · Groq AI
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/prompt-refiner)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://prompt-refiner-snowy.vercel.app)
 
 ---
 
