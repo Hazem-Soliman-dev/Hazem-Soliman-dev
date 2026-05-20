@@ -132,7 +132,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 **Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nexflow)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
 [![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
 
 **Features:**
@@ -175,6 +175,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 **Architecture:** Monorepo with separate NestJS backend and Next.js frontend
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/InsightAgent)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://insight-agent-frontend-lilac.vercel.app)
 
 ---
 
