@@ -18,6 +18,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 - 🏥 Currently building **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
 - 🌍 Previously contributed to **Otasky** (live marketplace) and **KONTAINAR** (4-platform ERP/CRM)
+- 🧠 Recently shipped **NexFlow**, **InsightAgent**, and **ProposliGo** — AI and business tools
 - 🤖 Passionate about **AI integration** and building tools people actually use
 - 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026
 - 📍 Based in **Giza, Egypt** — open to remote opportunities
@@ -77,11 +78,11 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ### Integrations
 
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Polar](https://img.shields.io/badge/Polar-1A1A1A?style=flat-square&logo=polar&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
-![Polar](https://img.shields.io/badge/Polar-1A1A1A?style=flat-square&logo=polar&logoColor=white)
 
 ### AI
 
@@ -97,6 +98,8 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 **Stack:** NestJS · TypeScript · Prisma · PostgreSQL · Next.js · Zustand · React Query · Radix UI · Cloudinary · Twilio · Railway
 
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://med-flow-frontend.vercel.app)
+
 **What I built:**
 - Complete auth — register, login, email OTP, JWT refresh tokens, OAuth
 - RBAC for 5 roles (Patient, Doctor, Receptionist, Clinic Admin, Super Admin)
@@ -107,6 +110,74 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
+### 🌍 Otasky — Live Talent Marketplace
+> Two-sided freelance marketplace platform (web and mobile) — contributed as part of Mega Serve team
+
+**Stack:** Next.js · Node.js · Express · TypeScript · PostgreSQL · Sequelize · Stripe · AWS · Twilio · Firebase
+
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://otasky.com.au)
+
+**My contributions:**
+- Built frontend web features across multiple sections of the live platform
+- Built legal compliance backend services — Terms of Service, Privacy Policy, dispute resolution APIs
+- Developed support system backend with ticket management and status tracking
+- Updated user management module — authentication flows and profile operations
+- Implemented sign-up page frontend logic using custom hooks, Zustand, and Zod validation
+- Worked in Agile environment with CI/CD collaborating with product manager, senior engineer, backend developer, and mobile developer
+
+---
+
+### 🏢 NexFlow — Business Operating System
+> Unified CRM, Inventory, and Invoicing with real-time RBAC
+
+**Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nexflow)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
+
+**Features:**
+- Drag-and-drop Kanban pipeline for deal management
+- Atomic stock management with adjustment logs
+- Invoice creation and export to PDF (jsPDF)
+- Role-based dashboards — Global, Team, Personal, Logistics, Financial KPIs
+- NextAuth.js v5 with frictionless demo login
+
+**RBAC Matrix:**
+
+| Module | ADMIN | MANAGER | SALES_REP | WAREHOUSE | ACCOUNTANT |
+|--------|-------|---------|-----------|-----------|------------|
+| Contacts (CRM) | Full | Read/Write | Own Only | Read | Read |
+| Deals (Kanban) | Full | Read/Write | Own Only | — | — |
+| Products | Full | Read | Read | Full | Read |
+| Stock Adjustments | ✅ | — | — | ✅ | — |
+| Invoices | Full | — | Create | — | Create/Pay |
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nexflow)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
+
+---
+
+### 🤖 InsightAgent — Agentic Business Intelligence System
+> Upload CSV files, ask questions in plain English, get instant visualizations
+
+**Stack:** NestJS · Prisma · PostgreSQL (Neon) · Redis · Groq SDK (Llama 3.3-70b) · Clerk · Polar · Next.js 14 · ShadCN · Radix UI · Tailwind CSS · Recharts
+
+**Features:**
+- Multi-file CSV upload → dynamic PostgreSQL table creation
+- Smart JOIN detection across uploaded datasets
+- Natural-language querying (English → SQL) via Groq AI
+- Auto-visualization — tables, bar, pie, and line charts
+- Animated real-time thinking UI showing LLM processing steps
+- Clerk authentication with JWT verification and route protection
+- Polar subscription system — credit packs with webhook-based fulfillment
+- Admin control panel — manage users, roles, credits, and system stats
+
+**Architecture:** Monorepo with separate NestJS backend and Next.js frontend
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/InsightAgent)
+
+---
+
 ### 📝 ProposliGo — AI Proposal Generator
 > Generate professional job proposals with AI
 
@@ -114,23 +185,11 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 **Features:**
 - AI proposal generation with tone selection (aggressive, professional, concise)
-- Credit-based payment system with Polar
+- Credit-based payment system with Polar (migrated from Stripe)
 - Clerk authentication and user management
 - Profile management with proposal history
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/proposligo)
-
----
-
-### 🤖 Insight Agent — AI Business Intelligence
-> Ask questions in English, get instant visualizations
-
-**Stack:** NestJS · Prisma · PostgreSQL · Groq SDK (Llama 3.3-70b) · Next.js · ShadCN · Recharts
-
-**Features:** CSV Upload → Dynamic Tables → AI JOIN Detection → English → SQL → Auto Charts
-
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/insight-agent)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ProposliGo)
 
 ---
 
@@ -177,7 +236,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-### 🏢 CRM Dashboard — Real Estate Lead Management
+### 🏠 CRM Dashboard — Real Estate Lead Management
 > Enterprise CRM for 13 agents
 
 **Stack:** Next.js 14 · TypeScript · Tailwind · ShadCN · TanStack Table · Recharts · Zod · MySQL · JWT
