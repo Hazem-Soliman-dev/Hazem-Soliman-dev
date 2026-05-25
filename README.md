@@ -7,6 +7,7 @@
 Building production SaaS platforms, enterprise systems, and AI-integrated applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev-swvazs6.gamma.site)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
 
 </div>
@@ -17,7 +18,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 - 🏥 Currently building **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
 - 🌍 Previously contributed to **Otasky** (live marketplace) and **KONTAINAR** (4-platform ERP/CRM)
-- 🧠 Recently shipped **NexFlow**, **InsightAgent**, and **ProposliGo** — AI and business tools
+- 🧠 Recently shipped **NexFlow**, **HireFlow**, **InsightAgent**, and **ProposliGo**
 - 🤖 Passionate about **AI integration** and building tools people actually use
 - 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026
 - 📍 Based in **Giza, Egypt** — open to remote opportunities
@@ -62,6 +63,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
 
 ### Cloud and DevOps
 
@@ -82,6 +84,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+![UploadThing](https://img.shields.io/badge/UploadThing-C53030?style=flat-square&logo=uploadthing&logoColor=white)
 
 ### AI
 
@@ -131,9 +134,6 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 **Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
-
 **Features:**
 - Drag-and-drop Kanban pipeline for deal management
 - Atomic stock management with adjustment logs
@@ -151,8 +151,54 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 | Stock Adjustments | ✅ | — | — | ✅ | — |
 | Invoices | Full | — | Create | — | Create/Pay |
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nexflow)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
 [![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
+
+---
+
+### 👔 HireFlow — AI-Powered Applicant Tracking System
+> Streamline candidate sourcing, evaluation, and management with AI
+
+**Stack:** Next.js 16 · TypeScript · Prisma · PostgreSQL · Groq SDK (Llama 3.3-70b) · dnd-kit · UploadThing · Nodemailer · Recharts · Tailwind CSS
+
+**Features:**
+- Drag-and-drop Kanban pipeline — Applied → Screened → Interview → Offer → Hired/Rejected
+- AI resume scoring — extracts PDF text and scores candidate fit 0–100% against job descriptions
+- Contextual AI feedback — 2–3 bullet insights on strengths and gaps
+- Smart interview scheduler with automated Nodemailer notifications to candidates and interviewers
+- Analytics dashboard with pipeline spread and AI score distributions
+- 4-role sandbox — HR Admin, Recruiter, Hiring Manager, Candidate
+- Graceful fallback — mock scoring if Groq API is unavailable
+
+**Role Matrix:**
+
+| Feature | HR Admin | Recruiter | Hiring Manager | Candidate |
+|---------|----------|-----------|----------------|-----------|
+| System Settings | ✅ | — | — | — |
+| Publish Jobs | ✅ | ✅ | — | — |
+| Pipeline Management | ✅ | ✅ | Read | — |
+| AI Score Review | ✅ | ✅ | ✅ | Own Only |
+| Apply / Upload Resume | — | — | — | ✅ |
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/HireFlow)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://hire-flow-eosin.vercel.app)
+
+---
+
+### 🍕 Electro Pi — Bilingual Food Ordering Platform
+> Food ordering prototype with cart, payments, and admin management
+
+**Stack:** Next.js 16 · React 19 · TypeScript · Drizzle ORM · PostgreSQL (Neon) · Clerk · Polar · UploadThing · Tailwind CSS v4
+
+**Features:**
+- Bilingual menu browsing with cart and order placement
+- Dual payment path — cash-on-delivery and Polar checkout with local simulator fallback
+- Authenticated orders history page
+- Admin dashboard for menu content management
+- Image uploads via UploadThing
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Electro)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://electro-pink.vercel.app)
 
 ---
 
@@ -235,7 +281,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 | **Hadoola-Store** | Next.js 15 | Customer e-commerce — cart, checkout |
 | **Backend API** | Laravel 12, MySQL, Redis | Centralized REST API — RBAC for 4 roles |
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/kontainar)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/crm-dashboard)
 
 ---
 
@@ -341,7 +387,6 @@ Open to **Full-Stack Developer** and **Backend Developer** roles.
 
 [![Email](https://img.shields.io/badge/hazem.soliman.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev-swvazs6.gamma.site)
 
 ---
 
