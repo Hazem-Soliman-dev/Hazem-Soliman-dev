@@ -7,6 +7,7 @@
 Building production SaaS platforms, enterprise systems, and AI-integrated applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev.github.io)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
 
 </div>
@@ -383,6 +384,7 @@ Open to **Full-Stack Developer** and **Backend Developer** roles.
 **Remote** · **Hybrid** · **Available Immediately**
 
 [![Email](https://img.shields.io/badge/hazem.soliman.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
+[![Portfolio](https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev.github.io)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
 
 ---
