@@ -324,7 +324,6 @@ Solo-built customer storefront and admin dashboard.
 | Capital University (Helwan) | B.Sc. Business Information Systems (2022-2026) | 82.67% (Very Good) |
 | NTI | MEAN Stack Bootcamp (120h) | 100% (Honors) |
 | DEPI | React/MERN Bootcamp (200h) | Excellent |
-| DSC Cairo University | Backend Bootcamp (60h) | — |
 
 ---
 
@@ -332,7 +331,6 @@ Solo-built customer storefront and admin dashboard.
 
 | Role | Organization | What I Did |
 |------|-------------|------------|
-| **Backend Mentor** | Microsoft Student Club (SCU) | Mentored 20+ students |
 | **Team Leader** | Digitopia Hackathon 2025 | Led 5-member team — MVP in 48h |
 | **Group Leader** | DEPI | Coordinated 18-member group |
 
