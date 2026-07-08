@@ -281,7 +281,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 | **Hadoola-Store** | Next.js 15 | Customer e-commerce — cart, checkout |
 | **Backend API** | Laravel 12, MySQL, Redis | Centralized REST API — RBAC for 4 roles |
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/crm-dashboard)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Kontainar_system)
 
 ---
 
@@ -303,7 +303,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 Solo-built customer storefront and admin dashboard.
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ecommerce-mean)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/E-Commerce_By_MEAN-Stack)
 
 ---
 
