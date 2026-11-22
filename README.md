@@ -1,5 +1,3 @@
-<div align="center">
-
 # Hey, I'm Hazem Soliman 👋
 
 **Full-Stack Developer**
@@ -10,17 +8,18 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev.github.io)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
 
-</div>
+ 
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🏥 Currently building **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
+- 💼 Software Engineering Intern at **Raya IT** — RTU Integration & SW Development Track (Sep 2026 – Present); completed Foundations and Sprint 1 (Networks & Web)
+- 🏥 Built **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
 - 🌍 Previously contributed to **Otasky** (live marketplace) and **KONTAINAR** (4-platform ERP/CRM)
 - 🧠 Recently shipped **NexFlow**, **HireFlow**, **InsightAgent**, and **ProposliGo**
 - 🤖 Passionate about **AI integration** and building tools people actually use
-- 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026
+- 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026 (GPA: 81.64%)
 - 📍 Based in **Giza, Egypt** — open to remote opportunities
 - 📫 **hazem.soliman.dev@gmail.com**
 
@@ -32,6 +31,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
@@ -42,6 +42,8 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
@@ -98,7 +100,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ### 🏥 MedFlow — SaaS Medical Management Platform
 > Multi-tenant medical system with 5 dashboards
 
-**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · Next.js · Zustand · React Query · Radix UI · Cloudinary · Twilio · Railway
+**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · Next.js · Zustand · React Query · Radix UI · Twilio · Railway
 
 [![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://med-flow-frontend.vercel.app)
 
@@ -219,7 +221,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 **Architecture:** Monorepo with separate NestJS backend and Next.js frontend
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/InsightAgent)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Insight-Agent)
 [![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://insight-agent-frontend-lilac.vercel.app)
 
 ---
@@ -230,7 +232,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 **Stack:** Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Clerk · Groq SDK · Polar · Tailwind CSS
 
 **Features:**
-- AI proposal generation with tone selection (aggressive, professional, concise)
+- AI proposal generation with selectable writing tone
 - Credit-based payment system with Polar (migrated from Stripe)
 - Clerk authentication and user management
 - Profile management with proposal history
@@ -311,84 +313,8 @@ Solo-built customer storefront and admin dashboard.
 
 | Role | Company | Period | Type |
 |------|---------|--------|------|
-| **Full-Stack Developer** | XPilot (MedFlow) | 03/2026 – Present | Remote |
-| **Full-Stack Developer** | Mega Serve (Otasky) | 02/2026 – 03/2026 | Remote (Australia) |
-| **Full-Stack Developer** | Pencil Studio | 09/2025 – 02/2026 | Remote |
+| **Software Engineering Intern** | Raya IT (RTU Program) | 09/2026 – Present | Cairo |
+| **Full-Stack Developer** | XPilot (MedFlow) | 04/2026 – 05/2026 | Remote (Dubai) |
+| **Full-Stack Developer Intern** | Mega Serve (Otasky) | 02/2026 – 03/2026 | Remote (Australia) |
+| **Full-Stack Developer Intern** | Pencil Studio | 09/2025 – 01/2026 | Remote (Egypt) |
 | **Customer Services Trainee** | Banque Misr | 07/2023 – 08/2023 | On-site |
-
----
-
-## 🎓 Education
-
-| Institution | Program | Grade |
-|-------------|---------|-------|
-| Capital University (Helwan) | B.Sc. Business Information Systems (2022-2026) | 82.67% (Very Good) |
-| NTI | MEAN Stack Bootcamp (120h) | 100% (Honors) |
-| DEPI | React/MERN Bootcamp (200h) | Excellent |
-
----
-
-## 🤝 Leadership
-
-| Role | Organization | What I Did |
-|------|-------------|------------|
-| **Team Leader** | Digitopia Hackathon 2025 | Led 5-member team — MVP in 48h |
-| **Group Leader** | DEPI | Coordinated 18-member group |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Hazem-Soliman-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hazem-Soliman-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hazem-Soliman-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Hazem-Soliman-dev&theme=tokyonight&no-frame=true&column=7&margin-w=10" alt="Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hazem-Soliman-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### 📬 Let's Connect
-
-Open to **Full-Stack Developer** and **Backend Developer** roles.
-
-**Remote** · **Hybrid** · **Available Immediately**
-
-[![Email](https://img.shields.io/badge/hazem.soliman.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hazem.soliman.dev@gmail.com)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev.github.io)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=Hazem-Soliman-dev&color=0A66C2&style=flat-square&label=Profile+Views)
-
-</div>
