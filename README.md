@@ -14,7 +14,7 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ## 🧑‍💻 About Me
 
-- 💼 Software Engineering Intern at **Raya IT** — RTU Integration & SW Development Track (Sep 2026 – Present); completed Foundations and Sprint 1 (Networks & Web)
+- 💼 Software Engineering Intern at **Raya IT** — RTU Integration & SW Development Track (Sep 2026 – Present); completed Foundations, Sprint 1 (Java), and Sprint 2 (Advanced Java)
 - 🏥 Built **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
 - 🌍 Previously contributed to **Otasky** (live marketplace) and **KONTAINAR** (4-platform ERP/CRM)
 - 🧠 Recently shipped **NexFlow**, **HireFlow**, **InsightAgent**, and **ProposliGo**
@@ -22,6 +22,19 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 - 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026 (GPA: 81.64%)
 - 📍 Based in **Giza, Egypt** — open to remote opportunities
 - 📫 **hazem.soliman.dev@gmail.com**
+
+---
+
+## 📌 Projects
+
+| Project | What it is | Link |
+|---------|------------|------|
+| **ProposliGo** | AI proposal generator for freelancers | [Live Demo](https://proposligo.vercel.app) |
+| **HireFlow** | AI-powered applicant tracking system | [Live Demo](https://hire-flow-eosin.vercel.app) |
+| **Mosanada** | Multi-tenant SaaS platform — subscription billing with double-entry bookkeeping | [API Docs](https://mosanada-production.up.railway.app/api/docs) |
+| **Transaction Pipeline** | Java 21 transaction processing pipeline — design patterns and virtual threads | [Repo](https://github.com/Hazem-Soliman-dev/transaction-pipeline) |
+| **InsightAgent** | Agentic business intelligence — ask your data questions in plain English | [Live Demo](https://insight-agent-frontend-lilac.vercel.app) |
+| **NexFlow** | Business operating system — CRM, inventory, and invoicing | [Live Demo](https://next-flow-taupe.vercel.app) |
 
 ---
 
@@ -34,7 +47,6 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Backend
@@ -45,7 +57,6 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 ### Frontend
 
@@ -318,3 +329,4 @@ Solo-built customer storefront and admin dashboard.
 | **Full-Stack Developer Intern** | Mega Serve (Otasky) | 02/2026 – 03/2026 | Remote (Australia) |
 | **Full-Stack Developer Intern** | Pencil Studio | 09/2025 – 01/2026 | Remote (Egypt) |
 | **Customer Services Trainee** | Banque Misr | 07/2023 – 08/2023 | On-site |
+
