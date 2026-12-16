@@ -25,19 +25,6 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-## 📌 Projects
-
-| Project | What it is | Link |
-|---------|------------|------|
-| **ProposliGo** | AI proposal generator for freelancers | [Live Demo](https://proposligo.vercel.app) |
-| **HireFlow** | AI-powered applicant tracking system | [Live Demo](https://hire-flow-eosin.vercel.app) |
-| **Mosanada** | Multi-tenant SaaS platform — subscription billing with double-entry bookkeeping | [API Docs](https://mosanada-production.up.railway.app/api/docs) |
-| **Transaction Pipeline** | Java 21 transaction processing pipeline — design patterns and virtual threads | [Repo](https://github.com/Hazem-Soliman-dev/transaction-pipeline) |
-| **InsightAgent** | Agentic business intelligence — ask your data questions in plain English | [Live Demo](https://insight-agent-frontend-lilac.vercel.app) |
-| **NexFlow** | Business operating system — CRM, inventory, and invoicing | [Live Demo](https://next-flow-taupe.vercel.app) |
-
----
-
 ## ⚡ What I Work With
 
 ### Languages
@@ -108,64 +95,34 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ## 🚀 Featured Projects
 
-### 🏥 MedFlow — SaaS Medical Management Platform
-> Multi-tenant medical system with 5 dashboards
+### 🛒 Shahn Store Order Service — Sprint 2 Team Project
+> Six-person Java team project: order import, validation and status rules for the Shahn store
 
-**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · Next.js · Zustand · React Query · Radix UI · Twilio · Railway
-
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://med-flow-frontend.vercel.app)
+**Stack:** Java 17 · Maven · JUnit 5
 
 **What I built:**
-- Complete auth — register, login, email OTP, JWT refresh tokens, OAuth
-- RBAC for 5 roles (Patient, Doctor, Receptionist, Clinic Admin, Super Admin)
-- Clinic onboarding with dynamic Q&A
-- Inventory management with low-stock alerts
-- Staff availability with slot generation
-- CI/CD and Agile with designer and intern developer
+- Domain layer: order, order line and product model that the rest of the team built on
+- Validation rules for messy CSV imports, skipping a bad line with the reason it failed
+- Order state machine: NEW → PAID → SHIPPED → DELIVERED, with CANCELLED where the rules allow it
+- JUnit 5 suites covering the domain rules and the status transitions
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/seif3113/shahn-orders)
 
 ---
 
-### 🌍 Otasky — Live Talent Marketplace
-> Two-sided freelance marketplace platform (web and mobile) — contributed as part of Mega Serve team
+### 📝 ProposliGo — AI Proposal Generator
+> Generate professional job proposals with AI
 
-**Stack:** Next.js · Node.js · Express · TypeScript · PostgreSQL · Sequelize · Stripe · AWS · Twilio · Firebase
-
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://otasky.com.au)
-
-**My contributions:**
-- Built frontend web features across multiple sections of the live platform
-- Built legal compliance backend services — Terms of Service, Privacy Policy, dispute resolution APIs
-- Developed support system backend with ticket management and status tracking
-- Updated user management module — authentication flows and profile operations
-- Implemented sign-up page frontend logic using custom hooks, Zustand, and Zod validation
-- Worked in Agile environment with CI/CD collaborating with product manager, senior engineer, backend developer, and mobile developer
-
----
-
-### 🏢 NexFlow — Business Operating System
-> Unified CRM, Inventory, and Invoicing with real-time RBAC
-
-**Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
+**Stack:** Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Clerk · Groq SDK · Polar · Tailwind CSS
 
 **Features:**
-- Drag-and-drop Kanban pipeline for deal management
-- Atomic stock management with adjustment logs
-- Invoice creation and export to PDF (jsPDF)
-- Role-based dashboards — Global, Team, Personal, Logistics, Financial KPIs
-- NextAuth.js v5 with frictionless demo login
+- AI proposal generation with selectable writing tone
+- Credit-based payment system with Polar (migrated from Stripe)
+- Clerk authentication and user management
+- Profile management with proposal history
 
-**RBAC Matrix:**
-
-| Module | ADMIN | MANAGER | SALES_REP | WAREHOUSE | ACCOUNTANT |
-|--------|-------|---------|-----------|-----------|------------|
-| Contacts (CRM) | Full | Read/Write | Own Only | Read | Read |
-| Deals (Kanban) | Full | Read/Write | Own Only | — | — |
-| Products | Full | Read | Read | Full | Read |
-| Stock Adjustments | ✅ | — | — | ✅ | — |
-| Invoices | Full | — | Create | — | Create/Pay |
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ProposliGo)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://proposligo.vercel.app)
 
 ---
 
@@ -198,20 +155,40 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-### 🍕 Electro Pi — Bilingual Food Ordering Platform
-> Food ordering prototype with cart, payments, and admin management
+### 🏗️ Mosanada — Multi-Tenant SaaS Platform
+> Subscription management with double-entry bookkeeping
 
-**Stack:** Next.js 16 · React 19 · TypeScript · Drizzle ORM · PostgreSQL (Neon) · Clerk · Polar · UploadThing · Tailwind CSS v4
+**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · JWT · Swagger · Vercel
 
-**Features:**
-- Bilingual menu browsing with cart and order placement
-- Dual payment path — cash-on-delivery and Polar checkout with local simulator fallback
-- Authenticated orders history page
-- Admin dashboard for menu content management
-- Image uploads via UploadThing
+| Event | Debit | Credit |
+|-------|-------|--------|
+| Invoice Created | Accounts Receivable | Deferred Revenue |
+| Payment Received | Cash | Accounts Receivable |
+| Revenue Recognized | Deferred Revenue | Subscription Revenue |
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Electro)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://electro-pink.vercel.app)
+- Row-level tenant isolation
+- Idempotent billing
+- 17+ API endpoints
+- Financial reports (Income Statement, Balance Sheet)
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/mosanada)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mosanada-production.up.railway.app/api/docs)
+
+---
+
+### ⚙️ Transaction Pipeline — Extensible Rule-Based Engine
+> Zero-framework Java 21 pipeline for processing immutable transactions
+
+**Stack:** Java 21 · Maven · JUnit 5 · Virtual Threads · GitHub Actions
+
+**Design:**
+- Chain of Responsibility stage flow: validation → fraud check → discount → execution, with short-circuit rejection
+- Strategy rules pluggable through a `TransactionRule` functional interface
+- Observer listeners for audit, logging and alerts after each transaction
+- Builder-based construction, with virtual threads for concurrent processing
+- JUnit 5 suites running on GitHub Actions
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/transaction-pipeline)
 
 ---
 
@@ -237,50 +214,30 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-### 📝 ProposliGo — AI Proposal Generator
-> Generate professional job proposals with AI
+### 🏢 NexFlow — Business Operating System
+> Unified CRM, Inventory, and Invoicing with real-time RBAC
 
-**Stack:** Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Clerk · Groq SDK · Polar · Tailwind CSS
+**Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
 
 **Features:**
-- AI proposal generation with selectable writing tone
-- Credit-based payment system with Polar (migrated from Stripe)
-- Clerk authentication and user management
-- Profile management with proposal history
+- Drag-and-drop Kanban pipeline for deal management
+- Atomic stock management with adjustment logs
+- Invoice creation and export to PDF (jsPDF)
+- Role-based dashboards — Global, Team, Personal, Logistics, Financial KPIs
+- NextAuth.js v5 with frictionless demo login
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ProposliGo)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://proposligo.vercel.app)
+**RBAC Matrix:**
 
----
+| Module | ADMIN | MANAGER | SALES_REP | WAREHOUSE | ACCOUNTANT |
+|--------|-------|---------|-----------|-----------|------------|
+| Contacts (CRM) | Full | Read/Write | Own Only | Read | Read |
+| Deals (Kanban) | Full | Read/Write | Own Only | — | — |
+| Products | Full | Read | Read | Full | Read |
+| Stock Adjustments | ✅ | — | — | ✅ | — |
+| Invoices | Full | — | Create | — | Create/Pay |
 
-### 🏗️ Mosanada — Multi-Tenant SaaS Platform
-> Subscription management with double-entry bookkeeping
-
-**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · JWT · Swagger · Vercel
-
-| Event | Debit | Credit |
-|-------|-------|--------|
-| Invoice Created | Accounts Receivable | Deferred Revenue |
-| Payment Received | Cash | Accounts Receivable |
-| Revenue Recognized | Deferred Revenue | Subscription Revenue |
-
-- Row-level tenant isolation
-- Idempotent billing
-- 17+ API endpoints
-- Financial reports (Income Statement, Balance Sheet)
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/mosanada)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mosanada-production.up.railway.app/api/docs)
-
----
-
-### ✨ Prompt Refiner — AI Requirements Tool
-> Rough ideas → structured software specs
-
-**Stack:** Next.js · TypeScript · Tailwind CSS · Groq AI
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/prompt-refiner)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://prompt-refiner-snowy.vercel.app)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
+[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
 
 ---
 
@@ -295,28 +252,6 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 | **Backend API** | Laravel 12, MySQL, Redis | Centralized REST API — RBAC for 4 roles |
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Kontainar_system)
-
----
-
-### 🏠 CRM Dashboard — Real Estate Lead Management
-> Enterprise CRM for 13 agents
-
-**Stack:** Next.js 14 · TypeScript · Tailwind · ShadCN · TanStack Table · Recharts · Zod · MySQL · JWT
-
-**Features:** 6-stage pipeline · Multi-currency (5 currencies) · RBAC (4 roles) · Bilingual (AR/EN) · Dark/light mode
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/crm-dashboard)
-
----
-
-### 🛒 E-Commerce — MEAN Stack
-> NTI Graduation Project — 100% Score
-
-**Stack:** Angular · Node.js · Express · MongoDB · JWT · bcrypt · Multer
-
-Solo-built customer storefront and admin dashboard.
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/E-Commerce_By_MEAN-Stack)
 
 ---
 
