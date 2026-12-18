@@ -1,8 +1,8 @@
 # Hey, I'm Hazem Soliman 👋
 
-**Full-Stack Developer**
+**Full-Stack Engineer**
 
-Building production SaaS platforms, enterprise systems, and AI-integrated applications.
+Java backends and TypeScript front ends, with JUnit 5 test suites.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hazem-soliman-swd)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hazem-soliman-dev.github.io)
@@ -15,26 +15,14 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ## 🧑‍💻 About Me
 
 - 💼 Software Engineering Intern at **Raya IT** — RTU Integration & SW Development Track (Sep 2026 – Present); completed Foundations, Sprint 1 (Java), and Sprint 2 (Advanced Java)
-- 🏥 Built **MedFlow** at **XPilot** — SaaS medical platform with 5 dashboards
+- ☕ Contributing to **Sufra**, a shared Java codebase — promo-redemption logic and JUnit 5 suites, delivered through pull requests
+- ⚙️ Building **Transaction Pipeline** — Java 21 design patterns with a GitHub Actions pipeline that runs the tests
+- 🏥 Built **MedFlow** at **XPilot** — SaaS medical platform (NestJS, Prisma, PostgreSQL)
 - 🌍 Previously contributed to **Otasky** (live marketplace) and **KONTAINAR** (4-platform ERP/CRM)
-- 🧠 Recently shipped **NexFlow**, **HireFlow**, **InsightAgent**, and **ProposliGo**
-- 🤖 Passionate about **AI integration** and building tools people actually use
+- 🤖 Interested in AI integration where it does real work, not as decoration
 - 🎓 **B.Sc. in Business Information Systems** — Capital University (Helwan), graduated 2026 (GPA: 81.64%)
 - 📍 Based in **Giza, Egypt** — open to remote opportunities
 - 📫 **hazem.soliman.dev@gmail.com**
-
----
-
-## 📌 Projects
-
-| Project | What it is | Link |
-|---------|------------|------|
-| **ProposliGo** | AI proposal generator for freelancers | [Live Demo](https://proposligo.vercel.app) |
-| **HireFlow** | AI-powered applicant tracking system | [Live Demo](https://hire-flow-eosin.vercel.app) |
-| **Mosanada** | Multi-tenant SaaS platform — subscription billing with double-entry bookkeeping | [API Docs](https://mosanada-production.up.railway.app/api/docs) |
-| **Transaction Pipeline** | Java 21 transaction processing pipeline — design patterns and virtual threads | [Repo](https://github.com/Hazem-Soliman-dev/transaction-pipeline) |
-| **InsightAgent** | Agentic business intelligence — ask your data questions in plain English | [Live Demo](https://insight-agent-frontend-lilac.vercel.app) |
-| **NexFlow** | Business operating system — CRM, inventory, and invoicing | [Live Demo](https://next-flow-taupe.vercel.app) |
 
 ---
 
@@ -42,9 +30,9 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ### Languages
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -54,9 +42,15 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+### Testing
+
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ### Frontend
 
@@ -108,148 +102,34 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ## 🚀 Featured Projects
 
-### 🏥 MedFlow — SaaS Medical Management Platform
-> Multi-tenant medical system with 5 dashboards
+### ☕ Sufra — Java Food-Ordering Service (team repo, forked)
+> Shared Java codebase with teammates; I contribute to it through pull requests
 
-**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · Next.js · Zustand · React Query · Radix UI · Twilio · Railway
-
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://med-flow-frontend.vercel.app)
+**Stack:** Java 17 · Maven · JUnit 5 · Git
 
 **What I built:**
-- Complete auth — register, login, email OTP, JWT refresh tokens, OAuth
-- RBAC for 5 roles (Patient, Doctor, Receptionist, Clinic Admin, Super Admin)
-- Clinic onboarding with dynamic Q&A
-- Inventory management with low-stock alerts
-- Staff availability with slot generation
-- CI/CD and Agile with designer and intern developer
+- Once-per-customer promo-code redemption in PromoEngine and Checkout, merged upstream, plus phone validation added to the shared Phone class
+- A 118-line JUnit 5 suite covering repeat redemptions and invalid codes
+- JUnit tests for delivery-fee calculation, and review of teammates' pull requests, including the SMS delivery-notification feature
+
+[![Fork](https://img.shields.io/badge/GitHub-My_Fork-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Sufra)
+[![Upstream](https://img.shields.io/badge/GitHub-Upstream_Repo-181717?style=flat-square&logo=github)](https://github.com/H0SS4M/Sufra)
 
 ---
 
-### 🌍 Otasky — Live Talent Marketplace
-> Two-sided freelance marketplace platform (web and mobile) — contributed as part of Mega Serve team
+### ⚙️ Transaction Pipeline — Extensible Rule-Based Engine
+> Zero-framework Java 21 pipeline for processing immutable transactions
 
-**Stack:** Next.js · Node.js · Express · TypeScript · PostgreSQL · Sequelize · Stripe · AWS · Twilio · Firebase
+**Stack:** Java 21 · Maven · JUnit 5 · Virtual Threads · GitHub Actions
 
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://otasky.com.au)
+**Design:**
+- Chain of Responsibility stage flow: validation → fraud check → discount → execution, with short-circuit rejection
+- Strategy rules pluggable through a `TransactionRule` functional interface
+- Observer listeners for audit, logging and alerts after each transaction
+- Builder-based construction, with virtual threads for concurrent processing
+- JUnit 5 suites running on GitHub Actions
 
-**My contributions:**
-- Built frontend web features across multiple sections of the live platform
-- Built legal compliance backend services — Terms of Service, Privacy Policy, dispute resolution APIs
-- Developed support system backend with ticket management and status tracking
-- Updated user management module — authentication flows and profile operations
-- Implemented sign-up page frontend logic using custom hooks, Zustand, and Zod validation
-- Worked in Agile environment with CI/CD collaborating with product manager, senior engineer, backend developer, and mobile developer
-
----
-
-### 🏢 NexFlow — Business Operating System
-> Unified CRM, Inventory, and Invoicing with real-time RBAC
-
-**Stack:** Next.js 16 · React 19 · Tailwind CSS v4 · ShadCN · Radix UI · Prisma · PostgreSQL (Neon) · NextAuth.js v5 · dnd-kit · Recharts · jsPDF
-
-**Features:**
-- Drag-and-drop Kanban pipeline for deal management
-- Atomic stock management with adjustment logs
-- Invoice creation and export to PDF (jsPDF)
-- Role-based dashboards — Global, Team, Personal, Logistics, Financial KPIs
-- NextAuth.js v5 with frictionless demo login
-
-**RBAC Matrix:**
-
-| Module | ADMIN | MANAGER | SALES_REP | WAREHOUSE | ACCOUNTANT |
-|--------|-------|---------|-----------|-----------|------------|
-| Contacts (CRM) | Full | Read/Write | Own Only | Read | Read |
-| Deals (Kanban) | Full | Read/Write | Own Only | — | — |
-| Products | Full | Read | Read | Full | Read |
-| Stock Adjustments | ✅ | — | — | ✅ | — |
-| Invoices | Full | — | Create | — | Create/Pay |
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/nextflow)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-flow-taupe.vercel.app)
-
----
-
-### 👔 HireFlow — AI-Powered Applicant Tracking System
-> Streamline candidate sourcing, evaluation, and management with AI
-
-**Stack:** Next.js 16 · TypeScript · Prisma · PostgreSQL · Groq SDK (Llama 3.3-70b) · dnd-kit · UploadThing · Nodemailer · Recharts · Tailwind CSS
-
-**Features:**
-- Drag-and-drop Kanban pipeline — Applied → Screened → Interview → Offer → Hired/Rejected
-- AI resume scoring — extracts PDF text and scores candidate fit 0–100% against job descriptions
-- Contextual AI feedback — 2–3 bullet insights on strengths and gaps
-- Smart interview scheduler with automated Nodemailer notifications to candidates and interviewers
-- Analytics dashboard with pipeline spread and AI score distributions
-- 4-role sandbox — HR Admin, Recruiter, Hiring Manager, Candidate
-- Graceful fallback — mock scoring if Groq API is unavailable
-
-**Role Matrix:**
-
-| Feature | HR Admin | Recruiter | Hiring Manager | Candidate |
-|---------|----------|-----------|----------------|-----------|
-| System Settings | ✅ | — | — | — |
-| Publish Jobs | ✅ | ✅ | — | — |
-| Pipeline Management | ✅ | ✅ | Read | — |
-| AI Score Review | ✅ | ✅ | ✅ | Own Only |
-| Apply / Upload Resume | — | — | — | ✅ |
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/HireFlow)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://hire-flow-eosin.vercel.app)
-
----
-
-### 🍕 Electro Pi — Bilingual Food Ordering Platform
-> Food ordering prototype with cart, payments, and admin management
-
-**Stack:** Next.js 16 · React 19 · TypeScript · Drizzle ORM · PostgreSQL (Neon) · Clerk · Polar · UploadThing · Tailwind CSS v4
-
-**Features:**
-- Bilingual menu browsing with cart and order placement
-- Dual payment path — cash-on-delivery and Polar checkout with local simulator fallback
-- Authenticated orders history page
-- Admin dashboard for menu content management
-- Image uploads via UploadThing
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Electro)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://electro-pink.vercel.app)
-
----
-
-### 🤖 InsightAgent — Agentic Business Intelligence System
-> Upload CSV files, ask questions in plain English, get instant visualizations
-
-**Stack:** NestJS · Prisma · PostgreSQL (Neon) · Redis · Groq SDK (Llama 3.3-70b) · Clerk · Polar · Next.js 14 · ShadCN · Radix UI · Tailwind CSS · Recharts
-
-**Features:**
-- Multi-file CSV upload → dynamic PostgreSQL table creation
-- Smart JOIN detection across uploaded datasets
-- Natural-language querying (English → SQL) via Groq AI
-- Auto-visualization — tables, bar, pie, and line charts
-- Animated real-time thinking UI showing LLM processing steps
-- Clerk authentication with JWT verification and route protection
-- Polar subscription system — credit packs with webhook-based fulfillment
-- Admin control panel — manage users, roles, credits, and system stats
-
-**Architecture:** Monorepo with separate NestJS backend and Next.js frontend
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Insight-Agent)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://insight-agent-frontend-lilac.vercel.app)
-
----
-
-### 📝 ProposliGo — AI Proposal Generator
-> Generate professional job proposals with AI
-
-**Stack:** Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL · Clerk · Groq SDK · Polar · Tailwind CSS
-
-**Features:**
-- AI proposal generation with selectable writing tone
-- Credit-based payment system with Polar (migrated from Stripe)
-- Clerk authentication and user management
-- Profile management with proposal history
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/ProposliGo)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://proposligo.vercel.app)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/transaction-pipeline)
 
 ---
 
@@ -274,13 +154,16 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-### ✨ Prompt Refiner — AI Requirements Tool
-> Rough ideas → structured software specs
+### 🐍 Aldaleel-Raqamee — Stock Reservation API
+> High-concurrency Django REST API for stock reservation and inventory
 
-**Stack:** Next.js · TypeScript · Tailwind CSS · Groq AI
+**Stack:** Python · Django REST · PostgreSQL
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/prompt-refiner)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://prompt-refiner-snowy.vercel.app)
+**What I built:**
+- Row-level locking and ACID transactions so concurrent reservations cannot oversell stock
+- Inventory management with REST endpoints, plus a storefront UI on top of the API
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Aldaleel-Raqamee)
 
 ---
 
@@ -298,25 +181,14 @@ Building production SaaS platforms, enterprise systems, and AI-integrated applic
 
 ---
 
-### 🏠 CRM Dashboard — Real Estate Lead Management
-> Enterprise CRM for 13 agents
+## 📦 More projects
 
-**Stack:** Next.js 14 · TypeScript · Tailwind · ShadCN · TanStack Table · Recharts · Zod · MySQL · JWT
-
-**Features:** 6-stage pipeline · Multi-currency (5 currencies) · RBAC (4 roles) · Bilingual (AR/EN) · Dark/light mode
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/crm-dashboard)
-
----
-
-### 🛒 E-Commerce — MEAN Stack
-> NTI Graduation Project — 100% Score
-
-**Stack:** Angular · Node.js · Express · MongoDB · JWT · bcrypt · Multer
-
-Solo-built customer storefront and admin dashboard.
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/E-Commerce_By_MEAN-Stack)
+| Project | What it is | Link |
+|---------|------------|------|
+| **InsightAgent** | Agentic business intelligence — CSV upload to SQL, NestJS + Prisma + Redis | [Repo](https://github.com/Hazem-Soliman-dev/Insight-Agent) |
+| **HireFlow** | Applicant tracking with AI resume scoring, Next.js + Prisma | [Repo](https://github.com/Hazem-Soliman-dev/HireFlow) |
+| **ProposliGo** | AI proposal generator with credit-based billing | [Repo](https://github.com/Hazem-Soliman-dev/ProposliGo) |
+| **NexFlow** | CRM, inventory and invoicing with role-based access | [Repo](https://github.com/Hazem-Soliman-dev/nextflow) |
 
 ---
 
