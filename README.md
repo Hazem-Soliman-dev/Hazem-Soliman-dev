@@ -133,10 +133,10 @@ Java backends and TypeScript front ends, with JUnit 5 test suites.
 
 ---
 
-### 🏗️ Mosanada — Multi-Tenant SaaS Platform
-> Subscription management with double-entry bookkeeping
+### 🏗️ Mosanada — Multi-Tenant SaaS Billing Backend
+> Subscription billing on a double-entry ledger
 
-**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · JWT · Swagger · Vercel
+**Stack:** NestJS · TypeScript · Prisma · PostgreSQL · JWT/RBAC · Swagger + Scalar · GitHub Actions
 
 | Event | Debit | Credit |
 |-------|-------|--------|
@@ -144,26 +144,41 @@ Java backends and TypeScript front ends, with JUnit 5 test suites.
 | Payment Received | Cash | Accounts Receivable |
 | Revenue Recognized | Deferred Revenue | Subscription Revenue |
 
-- Row-level tenant isolation
-- Idempotent billing
-- 17+ API endpoints
-- Financial reports (Income Statement, Balance Sheet)
+- Row-level tenant isolation, deferred revenue recognition and partial payments
+- Idempotent billing, with an `Idempotency-Key` guarding the payment endpoints
+- OpenAPI 3.0 JSON served alongside Swagger UI and a Scalar reference
+- 19 unit and end-to-end test files, with CI green against PostgreSQL
 
-[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/mosanada)
-[![Live](https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mosanada-production.up.railway.app/api/docs)
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Mosanada)
+[![Live](https://img.shields.io/badge/API_Docs-000000?style=flat-square&logo=vercel&logoColor=white)](https://mosanada-production.up.railway.app/api/docs)
 
 ---
 
 ### 🐍 Aldaleel-Raqamee — Stock Reservation API
 > High-concurrency Django REST API for stock reservation and inventory
 
-**Stack:** Python · Django REST · PostgreSQL
+**Stack:** Python · Django REST · PostgreSQL 16 · GitHub Actions
 
 **What I built:**
-- Row-level locking and ACID transactions so concurrent reservations cannot oversell stock
-- Inventory management with REST endpoints, plus a storefront UI on top of the API
+- Row-level locking with `select_for_update` and ACID transactions, so concurrent reservations cannot oversell stock and conflicts come back as HTTP 409
+- Role-based permissions for admin and customer, plus idempotent order creation
+- OpenAPI documentation, a visual storefront on top of the same API, and CI running the suite against PostgreSQL 16
 
 [![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Aldaleel-Raqamee)
+
+---
+
+### 🧩 Interactive Sprint Builder — Claude skill
+> Turns a technical topic or a codebase into an interactive, bilingual lesson
+
+**Stack:** Markdown skill package · Single-file HTML output · Vanilla JS, zero dependencies
+
+**What I built:**
+- A skill (`SKILL.md` plus three reference files) that plans, builds and merges self-contained HTML lessons: animated isometric diagrams, a spotlighted code panel, facts and memory cards, and live `EN`/`AR` RTL switching
+- Four workflow modes (`/details`, `/build`, `/merge`, `/fix`), so the assistant follows one process instead of improvising every lesson
+- Its own design system, isometric SVG guide and lesson-data schema, which keeps every generated lesson visually consistent and mobile-first
+
+[![Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/Hazem-Soliman-dev/Interactive-Sprint-Builder)
 
 ---
 
